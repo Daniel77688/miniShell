@@ -1,0 +1,17 @@
+# Compilation artifacts
+cmake-build-debug/
+build/
+*.o
+*.a
+myshell_c
+tests
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
